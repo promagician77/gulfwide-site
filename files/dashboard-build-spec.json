@@ -1,0 +1,169 @@
+{
+  "name": "Gulfwide Dashboard",
+  "published": false,
+  "audiences": [
+    "Program team",
+    "Node leads",
+    "Partners and funders"
+  ],
+  "widgets": [
+    {
+      "id": "title",
+      "type": "title",
+      "label": "Gulfwide nature-based solutions"
+    },
+    {
+      "id": "metric-Projects",
+      "type": "metric",
+      "label": "Projects",
+      "source": {
+        "kind": "sheet",
+        "name": "Gulfwide Metrics",
+        "cell": "Gulfwide / Projects"
+      },
+      "creator": "Program manager"
+    },
+    {
+      "id": "metric-Acres",
+      "type": "metric",
+      "label": "Acres",
+      "source": {
+        "kind": "sheet",
+        "name": "Gulfwide Metrics",
+        "cell": "Gulfwide / Acres"
+      },
+      "creator": "Program manager"
+    },
+    {
+      "id": "metric-Shoreline (ft)",
+      "type": "metric",
+      "label": "Shoreline",
+      "source": {
+        "kind": "sheet",
+        "name": "Gulfwide Metrics",
+        "cell": "Gulfwide / Shoreline (ft)"
+      },
+      "creator": "Program manager"
+    },
+    {
+      "id": "metric-Funding Secured",
+      "type": "metric",
+      "label": "Funding secured",
+      "source": {
+        "kind": "sheet",
+        "name": "Gulfwide Metrics",
+        "cell": "Gulfwide / Funding Secured"
+      },
+      "creator": "Program manager"
+    },
+    {
+      "id": "metric-Funding Gap",
+      "type": "metric",
+      "label": "Funding gap",
+      "source": {
+        "kind": "sheet",
+        "name": "Gulfwide Metrics",
+        "cell": "Gulfwide / Funding Gap"
+      },
+      "creator": "Program manager"
+    },
+    {
+      "id": "chart-stage",
+      "type": "chart",
+      "label": "Projects by stage and node",
+      "source": {
+        "kind": "sheet",
+        "name": "Gulfwide Metrics",
+        "range": "Node rows x five stage columns"
+      },
+      "creator": "Program manager"
+    },
+    {
+      "id": "report-attention",
+      "type": "report",
+      "label": "Needs attention or stalled",
+      "source": {
+        "kind": "report",
+        "name": "Needs attention",
+        "columns": [
+          "Project Name",
+          "Node",
+          "Stage",
+          "Health",
+          "Node Lead",
+          "Last Reviewed"
+        ]
+      },
+      "viewerMode": "lastEditor",
+      "creator": "Program manager"
+    },
+    {
+      "id": "report-check",
+      "type": "report",
+      "label": "Data check: not on the map or review overdue",
+      "source": {
+        "kind": "report",
+        "name": "Data check",
+        "columns": [
+          "Project Name",
+          "Node",
+          "Latitude",
+          "Longitude",
+          "Last Reviewed"
+        ]
+      },
+      "viewerMode": "lastEditor",
+      "creator": "Program manager"
+    },
+    {
+      "id": "image-map",
+      "type": "image",
+      "label": "Map snapshot (refreshed after each sync)"
+    },
+    {
+      "id": "shortcut-map",
+      "type": "shortcut",
+      "label": "Open the live Gulfwide map",
+      "url": "https://www.arcgis.com/apps/mapviewer/index.html?webmap=GULFWIDE_WEBMAP_ID"
+    },
+    {
+      "id": "shortcut-nodes",
+      "type": "shortcut",
+      "label": "Node sheets",
+      "items": [
+        "Coastal Bend node projects",
+        "Barataria node projects",
+        "Mississippi Sound node projects",
+        "Mobile-Perdido node projects",
+        "Panhandle node projects"
+      ]
+    },
+    {
+      "id": "text-how",
+      "type": "richtext",
+      "label": "How to update your node in five minutes"
+    }
+  ],
+  "metricsSheetRefs": 40,
+  "reportColumnsFoundIn": 5,
+  "workflows": [
+    {
+      "name": "Review reminder",
+      "trigger": "Every Monday at 8:00",
+      "condition": "Review Due is checked (Last Reviewed blank or older than 60 days)",
+      "action": "Alert the Node Lead with the rows to review"
+    },
+    {
+      "name": "Health alert",
+      "trigger": "When rows change",
+      "condition": "Health changes to Needs attention or Stalled",
+      "action": "Alert the program manager"
+    },
+    {
+      "name": "Completion figures",
+      "trigger": "When rows change",
+      "condition": "Stage changes to Complete",
+      "action": "Update request to the Node Lead for Acres, Shoreline (ft) and Est. Completion"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+Node,Row,Project ID,Project,Problem,Handled by,What happens
+Coastal Bend,3,CBD-003,Shamrock Cove conservation acquisition,Secured more than estimated cost,node lead,One of the two numbers is out of date. Node lead checks.
+Coastal Bend,13,CBD-013,Portland conservation acquisition,Completion before start,node lead,Node lead corrects one of the dates.
+Coastal Bend,29,CBD-029,Oso Bay dune restoration III,Location outside the node,node lead,Point lands outside this node. Held off the map until the node lead confirms it.
+Coastal Bend,33,CBD-033,Shamrock Cove oyster reef III,Secured more than estimated cost,node lead,One of the two numbers is out of date. Node lead checks.
+Barataria,8,,Myrtle Grove oyster reef,Shoreline footage missing,node lead,Living shorelines and reefs need feet of shoreline. Node lead fills it in.
+Barataria,15,,Lake Salvador oyster reef,Shoreline footage missing,node lead,Living shorelines and reefs need feet of shoreline. Node lead fills it in.
+Barataria,16,,Myrtle Grove living shoreline,Shoreline footage missing,node lead,Living shorelines and reefs need feet of shoreline. Node lead fills it in.
+Barataria,17,,Barataria Bay marsh restoration II,Type mapped by judgement,"fixed, node lead confirms",Mapped to the nearest standard type; node lead confirms.
+Barataria,18,,Grand Isle oyster reef,Shoreline footage missing,node lead,Living shorelines and reefs need feet of shoreline. Node lead fills it in.
+Barataria,21,,Bayou Rigaud living shoreline,Shoreline footage missing,node lead,Living shorelines and reefs need feet of shoreline. Node lead fills it in.
+Barataria,22,,Grand Isle living shoreline,Shoreline footage missing,node lead,Living shorelines and reefs need feet of shoreline. Node lead fills it in.
+Barataria,23,,Myrtle Grove living shoreline II,Shoreline footage missing,node lead,Living shorelines and reefs need feet of shoreline. Node lead fills it in.
+Barataria,24,,Lake Salvador marsh restoration IV,Type mapped by judgement,"fixed, node lead confirms",Mapped to the nearest standard type; node lead confirms.
+Barataria,25,,Port Fourchon oyster reef,Shoreline footage missing,node lead,Living shorelines and reefs need feet of shoreline. Node lead fills it in.
+Barataria,26,,Grand Isle oyster reef II,Shoreline footage missing,node lead,Living shorelines and reefs need feet of shoreline. Node lead fills it in.
+Mississippi Sound,7,MSS-007,Ocean Springs green stormwater retrofit,No coordinates,node lead,"Node lead adds latitude and longitude. Until then the project is listed, not mapped."
+Mississippi Sound,8,MSS-008,Biloxi Back Bay living shoreline,Two stages selected,"fixed, node lead confirms",Latest stage kept; node lead confirms.
+Mississippi Sound,15,MSS-015,Pascagoula marsh restoration,No coordinates,node lead,"Node lead adds latitude and longitude. Until then the project is listed, not mapped."
+Mississippi Sound,17,MSS-017,Pass Christian oyster reef II,Two stages selected,"fixed, node lead confirms",Latest stage kept; node lead confirms.
+Mississippi Sound,20,MSS-020,Bay St. Louis marsh restoration,No coordinates,node lead,"Node lead adds latitude and longitude. Until then the project is listed, not mapped."
+Mississippi Sound,28,MSS-028,Pascagoula living shoreline,No coordinates,node lead,"Node lead adds latitude and longitude. Until then the project is listed, not mapped."
+Mobile-Perdido,1,PER-001,Perdido Bay wetland migration corridor,Cost is text (TBD),node lead,Left blank in the roll-up until the node lead enters a number.
+Mobile-Perdido,1,PER-001,Perdido Bay wetland migration corridor,Season or quarter instead of a date,"fixed, node lead confirms",Set to the first day of that season or quarter; node lead confirms.
+Mobile-Perdido,4,PER-004,Orange Beach dune restoration,Season or quarter instead of a date,"fixed, node lead confirms",Set to the first day of that season or quarter; node lead confirms.
+Mobile-Perdido,12,PER-012,Bon Secour living shoreline,Latitude and longitude swapped,"fixed, node lead confirms",Swapped back automatically; node lead confirms.
+Mobile-Perdido,20,PER-020,Orange Beach living shoreline IV,Season or quarter instead of a date,"fixed, node lead confirms",Set to the first day of that season or quarter; node lead confirms.
+Mobile-Perdido,21,PER-021,Bon Secour marsh restoration,Secured more than estimated cost,node lead,One of the two numbers is out of date. Node lead checks.
+Mobile-Perdido,22,PER-021,Bon Secour marsh restoration,Row pasted twice,"fixed, node lead confirms",Identical second row removed; node lead confirms.
+Mobile-Perdido,23,PER-022,Perdido Bay dune restoration,Cost is text (TBD),node lead,Left blank in the roll-up until the node lead enters a number.
+Mobile-Perdido,23,PER-022,Perdido Bay dune restoration,Season or quarter instead of a date,"fixed, node lead confirms",Set to the first day of that season or quarter; node lead confirms.
+Mobile-Perdido,24,PER-023,Soldier Creek green stormwater retrofit II,Latitude and longitude swapped,"fixed, node lead confirms",Swapped back automatically; node lead confirms.
+Mobile-Perdido,25,PER-024,Soldier Creek living shoreline,Season or quarter instead of a date,"fixed, node lead confirms",Set to the first day of that season or quarter; node lead confirms.
+Mobile-Perdido,28,PER-027,Big Lagoon marsh restoration,Cost is text (TBD),node lead,Left blank in the roll-up until the node lead enters a number.
+Mobile-Perdido,30,PER-011,Big Lagoon living shoreline III,Secured more than estimated cost,node lead,One of the two numbers is out of date. Node lead checks.
+Mobile-Perdido,30,PER-011,Big Lagoon living shoreline III,Project ID used twice,"fixed, node lead confirms",Later project gets the next free ID; node lead confirms.
+Mobile-Perdido,31,PER-030,Orange Beach living shoreline V,Secured more than estimated cost,node lead,One of the two numbers is out of date. Node lead checks.
+Panhandle,26,PAN-026,Port St. Joe marsh restoration,Longitude missing its minus sign,"fixed, node lead confirms",Sign restored automatically; node lead confirms.
+Panhandle,52,PAN-052,Callaway marsh restoration,Longitude missing its minus sign,"fixed, node lead confirms",Sign restored automatically; node lead confirms.
+Panhandle,61,PAN-061,Indian Pass living shoreline II,Longitude missing its minus sign,"fixed, node lead confirms",Sign restored automatically; node lead confirms.

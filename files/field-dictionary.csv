@@ -1,0 +1,20 @@
+Column,Type,Values,Required,What goes in it
+Project Name,Text/Number,,yes,Short name a partner would recognize.
+Project ID,Text/Number,,yes,"Node code and number, for example PAN-014. Never reused. The map uses it to match rows."
+Node,Dropdown (single),Coastal Bend; Barataria; Mississippi Sound; Mobile-Perdido; Panhandle,yes,One of the five nodes. Lets the map and the roll-up filter by node.
+County or Parish,Text/Number,,yes,Where the work happens.
+NBS Type,Dropdown (single),Living shoreline; Oyster reef; Marsh restoration; Dune and beach; Wetland migration corridor; Green stormwater; Land conservation,yes,"Seven types, the same in every node."
+Stage,Dropdown (single),Concept; Design and permitting; Funded; Construction; Complete,yes,Where the project is now. One value.
+Health,Dropdown (single),On track; Needs attention; Stalled,yes,"On track, Needs attention or Stalled."
+Lead Partner,Text/Number,,no,Organization leading delivery.
+Node Lead,Contact list,,yes,The person who keeps the row current. Gets the review reminders.
+Estimated Cost,Text/Number,,no,"Whole dollars, no text."
+Funding Secured,Text/Number,,no,Whole dollars committed so far.
+Funding Sources,Dropdown (multi),Federal grant; State; Local; Private; Settlement funds,no,Pick every source that applies.
+Acres,Text/Number,,no,Area restored or protected.
+Shoreline (ft),Text/Number,,no,Feet of shoreline treated. Required for living shorelines.
+Start Date,Date,,no,"Construction start, or planned start."
+Est. Completion,Date,,no,Planned or actual completion.
+Latitude,Text/Number,,yes,"Decimal degrees, WGS84, for example 29.7271."
+Longitude,Text/Number,,yes,"Decimal degrees, negative in the Gulf, for example -84.9880."
+Last Reviewed,Date,,yes,Date the node lead last checked this row. Drives the reminder.

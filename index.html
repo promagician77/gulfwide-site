@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Gulfwide Dashboard: five node sheets, one dashboard, one map</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="app.css">
+<script type="module" src="js/app.mjs"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="neatline" aria-hidden="true"></div>
+<header class="top">
+  <p class="kicker">Worked sample for a Smartsheet Gulfwide Dashboard. Fictional program, real Gulf geography.</p>
+  <h1>Five node sheets, one Gulfwide picture</h1>
+  <p class="lede">Five node sheets that grew their own way are assessed, given one set of standard fields, rolled up in Smartsheet, and mapped in ArcGIS Online. Each node keeps its own sheet and its own access. Every number on this page comes from running the code.</p>
+</header>
+<nav class="tabs" aria-label="Sections">
+  <div role="tablist" id="tablist" aria-label="Sections">
+    <button role="tab" id="t-dashboard" aria-controls="p-dashboard" aria-selected="true">Dashboard</button>
+    <button role="tab" id="t-assess" aria-controls="p-assess" aria-selected="false" tabindex="-1">Assessment</button>
+    <button role="tab" id="t-fields" aria-controls="p-fields" aria-selected="false" tabindex="-1">Standard fields</button>
+    <button role="tab" id="t-rollup" aria-controls="p-rollup" aria-selected="false" tabindex="-1">Roll-up</button>
+    <button role="tab" id="t-map" aria-controls="p-map" aria-selected="false" tabindex="-1">Map</button>
+    <button role="tab" id="t-access" aria-controls="p-access" aria-selected="false" tabindex="-1">Access</button>
+    <button role="tab" id="t-handoff" aria-controls="p-handoff" aria-selected="false" tabindex="-1">Handoff</button>
+    <button role="tab" id="t-measured" aria-controls="p-measured" aria-selected="false" tabindex="-1">Measured</button>
+  </div>
+</nav>
+<main id="main">
+  <section role="tabpanel" id="p-dashboard" aria-labelledby="t-dashboard" tabindex="0"></section>
+  <section role="tabpanel" id="p-assess" aria-labelledby="t-assess" tabindex="0" hidden></section>
+  <section role="tabpanel" id="p-fields" aria-labelledby="t-fields" tabindex="0" hidden></section>
+  <section role="tabpanel" id="p-rollup" aria-labelledby="t-rollup" tabindex="0" hidden></section>
+  <section role="tabpanel" id="p-map" aria-labelledby="t-map" tabindex="0" hidden></section>
+  <section role="tabpanel" id="p-access" aria-labelledby="t-access" tabindex="0" hidden></section>
+  <section role="tabpanel" id="p-handoff" aria-labelledby="t-handoff" tabindex="0" hidden></section>
+  <section role="tabpanel" id="p-measured" aria-labelledby="t-measured" tabindex="0" hidden></section>
+</main>
+<div id="tip" role="tooltip" hidden></div>
+<div id="live" class="sr" aria-live="polite"></div>
+<footer class="foot">
+  <p>Fictional program, nodes, projects, partners and people. Places, counties and parishes are real Gulf geography. Not connected to Smartsheet or ArcGIS Online.</p>
+  <p>Prepared by Jeff</p>
+</footer>
+</body>
+</html>

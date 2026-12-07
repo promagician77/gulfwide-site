@@ -1,0 +1,66 @@
+Node,Step,Who,Change,Cells
+Coastal Bend,1,build,"Rename ""County"" to ""County or Parish"".",0
+Coastal Bend,2,build,"Add ""Node"" (dropdown) and set every row to Coastal Bend.",36
+Coastal Bend,3,build,"Change ""Stage"" from Text/Number to Dropdown (single) with the standard values.",36
+Coastal Bend,4,build,"Map 10 spellings in ""Stage"" to 5 standard values (Completed -> Complete; Design -> Design and permitting; concept -> Concept; ...).",36
+Coastal Bend,5,build,"Change ""Health"" from Text/Number to Dropdown (single) with the standard values.",36
+Coastal Bend,6,build,"Map 7 spellings in ""Health"" to 3 standard values (on track -> On track; At risk -> Needs attention; OK -> On track; ...).",36
+Barataria,1,build,"Rename ""Parish"" to ""County or Parish"".",0
+Barataria,2,build,"Rename ""Project Type"" to ""NBS Type"".",0
+Barataria,3,build,"Rename ""Project Status"" to ""Health"".",0
+Barataria,4,build,"Rename ""Sponsor"" to ""Lead Partner"".",0
+Barataria,5,build,"Rename ""Project Manager"" to ""Node Lead"".",0
+Barataria,6,build,"Rename ""Cost Estimate"" to ""Estimated Cost"".",0
+Barataria,7,build,"Rename ""Funds Secured"" to ""Funding Secured"".",0
+Barataria,8,build,"Rename ""Completion Date"" to ""Est. Completion"".",0
+Barataria,9,build,"Rename ""Last Update"" to ""Last Reviewed"".",0
+Barataria,10,build,"Split ""Coordinates"" into Latitude and Longitude (decimal degrees).",27
+Barataria,11,build,"Add ""Project ID"" and number the rows BAR-001 to BAR-027 in sheet order.",27
+Barataria,12,build,"Add ""Node"" (dropdown) and set every row to Barataria.",27
+Barataria,13,node lead,"Add ""Shoreline (ft)"" (Text/Number). It starts blank.",0
+Barataria,14,build,"Map 7 spellings in ""NBS Type"" to 6 standard values (Marsh creation -> Marsh restoration; Conservation servitude -> Land conservation; Green infrastructure -> Green stormwater; ...).",27
+Barataria,15,build,"Map 5 spellings in ""Stage"" to 5 standard values (Planning -> Concept; Completed -> Complete; Engineering & Design -> Design and permitting).",27
+Barataria,16,build,"Change ""Health"" from Dropdown (single) with RYG symbols to Dropdown (single) with the standard values.",27
+Barataria,17,build,"Map 3 spellings in ""Health"" to 3 standard values (Yellow -> Needs attention; Green -> On track; Red -> Stalled).",27
+Mississippi Sound,1,build,"Rename ""County"" to ""County or Parish"".",0
+Mississippi Sound,2,build,"Change ""Stage"" from Dropdown (multi) to Dropdown (single) with the standard values.",29
+Mississippi Sound,3,build,"Change ""Funding Sources"" from Text/Number to Dropdown (multi) with the standard values.",26
+Mississippi Sound,4,build,"Convert ""Funding Sources"": comma-separated text to multi-select.",26
+Mobile-Perdido,1,build,"Rename ""Project"" to ""Project Name"".",0
+Mobile-Perdido,2,build,"Rename ""ID"" to ""Project ID"".",0
+Mobile-Perdido,3,build,"Rename ""County"" to ""County or Parish"".",0
+Mobile-Perdido,4,build,"Rename ""Type"" to ""NBS Type"".",0
+Mobile-Perdido,5,build,"Rename ""Phase"" to ""Stage"".",0
+Mobile-Perdido,6,build,"Rename ""Partner"" to ""Lead Partner"".",0
+Mobile-Perdido,7,build,"Rename ""Lead"" to ""Node Lead"".",0
+Mobile-Perdido,8,build,"Rename ""Budget"" to ""Estimated Cost"".",0
+Mobile-Perdido,9,build,"Rename ""Secured"" to ""Funding Secured"".",0
+Mobile-Perdido,10,build,"Rename ""Funding Source"" to ""Funding Sources"".",0
+Mobile-Perdido,11,build,"Rename ""Shoreline (mi)"" to ""Shoreline (ft)"".",0
+Mobile-Perdido,12,build,"Rename ""Start"" to ""Start Date"".",0
+Mobile-Perdido,13,build,"Rename ""End"" to ""Est. Completion"".",0
+Mobile-Perdido,14,build,"Add ""Node"" (dropdown) and set every row to Mobile-Perdido.",35
+Mobile-Perdido,15,node lead,"Add ""Last Reviewed"" (Date). It starts blank; the node lead fills it on the first review.",0
+Mobile-Perdido,16,build,"Map 7 spellings in ""NBS Type"" to 6 standard values (Living shoreline (hybrid) -> Living shoreline).",35
+Mobile-Perdido,17,build,"Map 6 spellings in ""Stage"" to 5 standard values (Design -> Design and permitting; Built -> Complete; Idea -> Concept; ...).",35
+Mobile-Perdido,18,build,"Change ""Node Lead"" from Text/Number to Contact list.",35
+Mobile-Perdido,19,node lead,"Convert ""Node Lead"": names to contacts (pick each person once).",35
+Mobile-Perdido,20,build,"Convert ""Estimated Cost"": money text to whole dollars.",35
+Mobile-Perdido,21,build,"Change ""Funding Sources"" from Dropdown (single) to Dropdown (multi) with the standard values.",32
+Mobile-Perdido,22,build,"Convert ""Funding Sources"": single choice to multi-select (no values change).",32
+Mobile-Perdido,23,build,"Convert ""Shoreline (ft)"": miles to feet (x 5,280).",24
+Mobile-Perdido,24,build,"Change ""Start Date"" from Text/Number to Date.",30
+Mobile-Perdido,25,build,"Convert ""Start Date"": text to dates.",30
+Panhandle,1,build,"Rename ""County"" to ""County or Parish"".",0
+Panhandle,2,build,"Rename ""Status"" to ""Health"".",0
+Panhandle,3,build,"Rename ""Est. Cost"" to ""Estimated Cost"".",0
+Panhandle,4,build,"Rename ""Funding Source(s)"" to ""Funding Sources"".",0
+Panhandle,5,build,"Rename ""Start"" to ""Start Date"".",0
+Panhandle,6,build,"Rename ""Completion"" to ""Est. Completion"".",0
+Panhandle,7,build,"Rename ""Lat"" to ""Latitude"".",0
+Panhandle,8,build,"Rename ""Long"" to ""Longitude"".",0
+Panhandle,9,build,"Add ""Node"" (dropdown) and set every row to Panhandle.",62
+Panhandle,10,build,"Map 7 spellings in ""NBS Type"" to 7 standard values (Living Shoreline -> Living shoreline; Wetland Migration -> Wetland migration corridor; Marsh -> Marsh restoration; ...).",62
+Panhandle,11,build,"Map 5 spellings in ""Stage"" to 5 standard values (Design/Permitting -> Design and permitting; Under Construction -> Construction).",62
+Panhandle,12,build,"Change ""Health"" from Text/Number to Dropdown (single) with the standard values.",62
+Panhandle,13,build,"Map 9 spellings in ""Health"" to 3 standard values (OK -> On track; On Track -> On track; on track -> On track; ...).",62

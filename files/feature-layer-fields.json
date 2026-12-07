@@ -1,0 +1,110 @@
+{
+  "name": "Gulfwide NBS Projects",
+  "geometryType": "esriGeometryPoint",
+  "spatialReference": {
+    "wkid": 4326
+  },
+  "uniqueField": "project_id",
+  "fields": [
+    {
+      "name": "OBJECTID",
+      "type": "esriFieldTypeOID",
+      "alias": "OBJECTID"
+    },
+    {
+      "name": "project_id",
+      "type": "esriFieldTypeString",
+      "alias": "Project ID",
+      "length": 16
+    },
+    {
+      "name": "project_name",
+      "type": "esriFieldTypeString",
+      "alias": "Project Name",
+      "length": 120
+    },
+    {
+      "name": "node",
+      "type": "esriFieldTypeString",
+      "alias": "Node",
+      "length": 32
+    },
+    {
+      "name": "county",
+      "type": "esriFieldTypeString",
+      "alias": "County or Parish",
+      "length": 40
+    },
+    {
+      "name": "nbs_type",
+      "type": "esriFieldTypeString",
+      "alias": "NBS Type",
+      "length": 40
+    },
+    {
+      "name": "stage",
+      "type": "esriFieldTypeString",
+      "alias": "Stage",
+      "length": 32
+    },
+    {
+      "name": "health",
+      "type": "esriFieldTypeString",
+      "alias": "Health",
+      "length": 20
+    },
+    {
+      "name": "lead_partner",
+      "type": "esriFieldTypeString",
+      "alias": "Lead Partner",
+      "length": 80
+    },
+    {
+      "name": "est_cost",
+      "type": "esriFieldTypeDouble",
+      "alias": "Estimated Cost (USD)"
+    },
+    {
+      "name": "funding_secured",
+      "type": "esriFieldTypeDouble",
+      "alias": "Funding Secured (USD)"
+    },
+    {
+      "name": "acres",
+      "type": "esriFieldTypeDouble",
+      "alias": "Acres"
+    },
+    {
+      "name": "shoreline_ft",
+      "type": "esriFieldTypeDouble",
+      "alias": "Shoreline (ft)"
+    },
+    {
+      "name": "start_date",
+      "type": "esriFieldTypeDateOnly",
+      "alias": "Start Date"
+    },
+    {
+      "name": "est_completion",
+      "type": "esriFieldTypeDateOnly",
+      "alias": "Est. Completion"
+    },
+    {
+      "name": "last_reviewed",
+      "type": "esriFieldTypeDateOnly",
+      "alias": "Last Reviewed"
+    },
+    {
+      "name": "sheet_row_url",
+      "type": "esriFieldTypeString",
+      "alias": "Open row in Smartsheet",
+      "length": 255
+    },
+    {
+      "name": "row_hash",
+      "type": "esriFieldTypeString",
+      "alias": "Row hash",
+      "length": 16
+    }
+  ]
+}
